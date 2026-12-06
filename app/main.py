@@ -1,6 +1,15 @@
-def main():
-    # write your code here
-    pass
+def main() -> None:
+    name = input("Enter name of the file: ")
+    content = []
+
+    while True:
+        line = input("Enter new line of content: ")
+        if line == "stop":
+            break
+        content.append(line)
+
+    with open(f"{name}.txt", "w", encoding="utf-8") as file:
+        file.write("\n".join(content))
 
 
 if __name__ == "__main__":

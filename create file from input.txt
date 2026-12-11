@@ -1,16 +1,17 @@
 
-file_name = input("Enter name of the file: ")
+def create_file_from_input():
+    file_name = input("Enter name of the file: ")
+    lines = []
 
-content = []
+    while True:
+        content = input("Enter new line of content: ")
+        if content == "stop":
+            break
+        lines.append(content)
 
-while True:
-    line = input("Enter new line of content: ")
+    with open(f"{file_name}.txt", "w", encoding="utf-8") as file:
+        file.write("\n".join(lines))
 
-    if line == "stop":
-        break
 
-    content.append(line)
-
-with open(f"{file_name}.txt", "w") as file:
-    file.write("\n".join(content))
-
+if __name__ == "__main__":
+    create_file_from_input()

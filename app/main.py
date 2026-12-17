@@ -4,10 +4,8 @@ def main() -> None:
 
     while True:
         line = input("Enter new line of content: ")
-
         if line == "stop":
             break
-
         lines.append(line)
 
     with open(file_name + ".txt", "w") as file:
@@ -16,5 +14,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
-

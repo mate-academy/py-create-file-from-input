@@ -1,4 +1,4 @@
-def main():
+def main() -> None:
     file_name = input("Enter name of the file: ")
     lines = []
 
@@ -16,3 +16,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

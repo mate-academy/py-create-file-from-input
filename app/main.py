@@ -1,14 +1,12 @@
 def main() -> None:
-    filename = input("Enter file name: ")
+    filename = input("Enter name of the file: ")
     lines = []
     while True:
-        line = input(
-            "Enter content line (or 'stop' to finish): "
-        )
+        line = input("Enter new line of content: ")
         if line == "stop":
             break
         lines.append(line)
-    with open(filename, "w", encoding="utf-8") as file:
+    with open(f"{filename}.txt", "w", encoding="utf-8") as file:
         if lines:
             file.write("\n".join(lines) + "\n")
 

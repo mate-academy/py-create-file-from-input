@@ -1,5 +1,4 @@
-
-def create_file() -> None:
+def main() -> None:
     file_name = input("Enter name of the file: ")
 
     content = []
@@ -13,7 +12,9 @@ def create_file() -> None:
         content.append(line)
 
     with open(f"{file_name}.txt", "w") as file:
-        file.write("\n".join(content))
+        for line in content:
+            file.write(line + "\n")
 
 
-create_file()
+if __name__ == "__main__":
+    main()
